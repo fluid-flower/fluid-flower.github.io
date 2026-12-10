@@ -21,6 +21,8 @@ select{background:transparent;border:1px solid var(--line);border-radius:8px;pad
 .hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:64px;padding:72px 0 90px}
 .eyebrow{color:var(--accent);font-size:13px;font-weight:750;letter-spacing:.06em;margin:0 0 18px}
 h1,h2,h3{line-height:1.22;letter-spacing:-.045em;margin:0;font-weight:750}
+/* 독일어 긴 낱말(Datenschutzerklärung)이 폰 폭에서 하이픈 없이 끊기던 것 — 제목은 독일어일 때 낱말 안에서 하이픈으로 나눈다(#1559). */
+:lang(de) h1,:lang(de) h2,:lang(de) h3{hyphens:auto;-webkit-hyphens:auto}
 h1{font-size:clamp(36px,4.2vw,58px)}
 h2{font-size:clamp(28px,3vw,38px)}
 h3{font-size:23px}
