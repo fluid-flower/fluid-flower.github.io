@@ -1,330 +1,154 @@
-[
-  {
-    "file": "smoke-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/04-smoke.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 25804,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "smoke-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/04-smoke.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 27418,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "smoke-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/04-smoke.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 26904,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "wind-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/06-wind-logo.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 22898,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "wind-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/06-wind-logo.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 23366,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "wind-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/06-wind-logo.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 23140,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "liquid-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/07-liquid.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 10554,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "liquid-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/07-liquid.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 9424,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "liquid-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/07-liquid.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 8070,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "swipe-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/08-swipe.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 16740,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "swipe-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/08-swipe.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 18020,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "swipe-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/08-swipe.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 15976,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "paths-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/02-wind-paths.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 113080,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "paths-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/02-wind-paths.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 117600,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "paths-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/02-wind-paths.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 121316,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "maze-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/05-wind-maze.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 117954,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "maze-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/05-wind-maze.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 116646,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "maze-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/05-wind-maze.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 114626,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "delivery-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/03-smoke-delivery.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 21280,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "delivery-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/03-smoke-delivery.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 23292,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "delivery-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/03-smoke-delivery.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 21944,
-    "note": "2026-10-02 실제 iOS 촬영. 기존 공개 모드만 선택; 2.5 신규 물 놀이터 제외. 촬영 버전을 홈페이지에 명시. 출시 2.4 기능 소개와 구분."
-  },
-  {
-    "file": "water-ko.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ko/01-water.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 34688,
-    "note": "iOS 2.5 실제 촬영 원본. 2026-10-04 출시 확인 후 로컬 소개에 추가. 공개 배포는 사용자 승인 대기."
-  },
-  {
-    "file": "water-en.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/en/01-water.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 34688,
-    "note": "iOS 2.5 실제 촬영 원본. 2026-10-04 출시 확인 후 로컬 소개에 추가. 공개 배포는 사용자 승인 대기."
-  },
-  {
-    "file": "water-ja.webp",
-    "source": "artifacts/app-store/2.5/raw/iphone-6.9/ja/01-water.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 34688,
-    "note": "iOS 2.5 실제 촬영 원본. 2026-10-04 출시 확인 후 로컬 소개에 추가. 공개 배포는 사용자 승인 대기."
-  },
-  {
-    "file": "waterpaths-ko.webp",
-    "source": "artifacts/app-store/2.6/raw/iphone-6.9/ko/02-water-paths.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 18510,
-    "note": "iOS 2.6 실제 촬영 원본(App Store 2번째 장면). 2026-10-08 출시 뒤 로컬 초안에 추가. 공개 배포는 사용자 승인 대기."
-  },
-  {
-    "file": "waterpaths-en.webp",
-    "source": "artifacts/app-store/2.6/raw/iphone-6.9/en/02-water-paths.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 21528,
-    "note": "iOS 2.6 실제 촬영 원본(App Store 2번째 장면). 2026-10-08 출시 뒤 로컬 초안에 추가. 공개 배포는 사용자 승인 대기."
-  },
-  {
-    "file": "waterpaths-ja.webp",
-    "source": "artifacts/app-store/2.7/raw/iphone-6.9/ja/02-water-paths.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 22670,
-    "note": "iOS 2.7 재촬영 원본(2.6 일본어 원본이 단계 목록 화면이라 10/8 다시 찍음, 대조표 검수). 공개 배포는 사용자 승인 대기."
-  },
-  {
-    "file": "target-ko.webp",
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/ko/02-force-arrow.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 76858,
-    "note": "2026-10-11 실제 iOS 2.8 촬영(스토어 2번 장면 — 12단계 우산 정답 성공 화면). cwebp -q 78, 원본 1320×2868의 절반. 2.8 출시 날 공개용 초안."
-  },
-  {
-    "file": "target-en.webp",
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/en/02-force-arrow.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 78174,
-    "note": "2026-10-11 실제 iOS 2.8 촬영(스토어 2번 장면 — 12단계 우산 정답 성공 화면). cwebp -q 78, 원본 1320×2868의 절반. 2.8 출시 날 공개용 초안."
-  },
-  {
-    "file": "target-ja.webp",
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/ja/02-force-arrow.png",
-    "width": 660,
-    "height": 1434,
-    "bytes": 77110,
-    "note": "2026-10-11 실제 iOS 2.8 촬영(스토어 2번 장면 — 12단계 우산 정답 성공 화면). cwebp -q 78, 원본 1320×2868의 절반. 2.8 출시 날 공개용 초안."
-  },
-  {
-    "file": "water-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 37568,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/03-water.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "target-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 85134,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/02-force-arrow.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "paths-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 120196,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/04-wind-paths.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "maze-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 102960,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/07-wind-maze.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "delivery-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 21806,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/05-smoke-delivery.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "smoke-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 21192,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/06-smoke.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "wind-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 19282,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/08-wind-logo.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "liquid-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 9110,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/09-liquid.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80)."
-  },
-  {
-    "file": "waterpaths-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 29086,
-    "source": "artifacts/app-store/2.8/raw/iphone-6.9/de/01-water-cup.png",
-    "note": "2026-10-13 홈페이지 독일어 추가. iOS 2.8 스토어 독일어 촬영본(cwebp -q 80). 물길 카드는 2.8 첫 장 「컵 채우기」(1단계 장면은 독일어 촬영이 없다)."
-  },
-  {
-    "file": "swipe-de.webp",
-    "width": 660,
-    "height": 1434,
-    "bytes": 18020,
-    "source": "swipe-en.webp",
-    "note": "2026-10-13 독일어 바람 그림 촬영본이 없어 영어 그림을 임시로 쓴다(화면 글자는 아래 탭뿐). 다음 iOS 촬영 때 독일어로 교체."
-  },
-  {
-    "file": "og.jpg",
-    "source": "smoke-en.webp · water-en.webp · wind-en.webp 원래 비율 축소 배치, 글자 없음",
-    "width": 1200,
-    "height": 630,
-    "bytes": 78988,
-    "note": "공유 미리보기 그림."
-  }
-]
+{
+ "assets/birth.mp4": {
+  "bytes": 109238,
+  "sha256": "326a901d5d92d084a3234fb8d021e51e5f856f5a0e104dec54ad0342840a6191"
+ },
+ "assets/birth.webp": {
+  "bytes": 6842,
+  "sha256": "1795e4d52f6030e97d492ad09b95e93ce28939445e646e46a0d3fc4033cd6b89"
+ },
+ "assets/cards/delivery.mp4": {
+  "bytes": 105330,
+  "sha256": "8e41ffbec06b95cff7e2f355dfbba2b7c414664088ea16961d488df336054f65"
+ },
+ "assets/cards/delivery.webp": {
+  "bytes": 4628,
+  "sha256": "c9619077e2b14240b57c64afeea93b39369fb5b0f55418a803f0a679a3e14e6d"
+ },
+ "assets/cards/liquid.mp4": {
+  "bytes": 108404,
+  "sha256": "00f6e5d7f82b12c0047c5bedf1e79ab81145f45ce69a6c783c529e340632a948"
+ },
+ "assets/cards/liquid.webp": {
+  "bytes": 2136,
+  "sha256": "13fd556f7b37923a229129a0280b7d8c1d049f82264eb211128791815f7813ae"
+ },
+ "assets/cards/maze.mp4": {
+  "bytes": 334267,
+  "sha256": "b63756870d11f7a1c1b50dadd26f1d5a564c55a82997f12c11e002a6bf651189"
+ },
+ "assets/cards/maze.webp": {
+  "bytes": 101288,
+  "sha256": "ecaaf1bbe62ddd250dab22cea6b3a5a0d26f0162842331a0585ad0a316b85f17"
+ },
+ "assets/cards/paths.mp4": {
+  "bytes": 356715,
+  "sha256": "a6a37ce061919b16b09b7a08e07c9c502be0f375429650b984c75beb09e0b091"
+ },
+ "assets/cards/paths.webp": {
+  "bytes": 11632,
+  "sha256": "80e4371dc56e3803de1499e5818cd0124c40a21cbdaabf678c43f0994af08f5f"
+ },
+ "assets/cards/smoke.mp4": {
+  "bytes": 653305,
+  "sha256": "3413315ddda901d37b7a6dcaacd703b97e7b9d33d044fa7fc2d408f99332a735"
+ },
+ "assets/cards/smoke.webp": {
+  "bytes": 12916,
+  "sha256": "32836d2ce1c97d1669a0866001d7e604d42483f308e22a7e6407e4bc25d9cbda"
+ },
+ "assets/cards/swipe.mp4": {
+  "bytes": 248247,
+  "sha256": "b0b77a2dfb5ad73b771feb03bf40aaab5145d88fce24293f4e0aa6daa3e6937e"
+ },
+ "assets/cards/swipe.webp": {
+  "bytes": 5408,
+  "sha256": "6972732c61c458cb0f3a7b2bd72b888ae182697aac4bb06a6c3c572e66b6f219"
+ },
+ "assets/cards/target.mp4": {
+  "bytes": 425911,
+  "sha256": "464f47cce7383c9fb4d7f8f3c61635ad29608703d7e961f6dbb4b22a894189c6"
+ },
+ "assets/cards/target.webp": {
+  "bytes": 9640,
+  "sha256": "924ef1307c0288288aba3a1aaa454e89d6d456f01cc12ec470463628f7e76438"
+ },
+ "assets/cards/water.mp4": {
+  "bytes": 228042,
+  "sha256": "53added0bbd1773612a46b94f699cdc4a600185f5015673cc1d8988c8fbf375c"
+ },
+ "assets/cards/water.webp": {
+  "bytes": 3638,
+  "sha256": "bda6adc3dac62f8ca3e15cbf379d005ec71aabe1a05beb333adf7309018047db"
+ },
+ "assets/cards/waterpaths.mp4": {
+  "bytes": 104528,
+  "sha256": "efb81baf9e3e312edc805950537c5c2ba82c89ab938d7ddb209cfede7b4cb779"
+ },
+ "assets/cards/waterpaths.webp": {
+  "bytes": 4510,
+  "sha256": "520fff150d5bf82aeff73248615f640a6437bae271d9ef6899caaf2d19863c7a"
+ },
+ "assets/cards/wind.mp4": {
+  "bytes": 655142,
+  "sha256": "5fb0262844d3aa2fec12a9b9ea7b37bfd086ea311f58c543e69cb053a1bede1f"
+ },
+ "assets/cards/wind.webp": {
+  "bytes": 9360,
+  "sha256": "96c78ac879146adda135094cb6a03fc5f2b4f1b63779857a7f8addfa2486571a"
+ },
+ "assets/hero-m.mp4": {
+  "bytes": 1433425,
+  "sha256": "b71933ed8854e019cf135e910b2e3461ab03f7aa3780c9f75313ad22487b4e53"
+ },
+ "assets/hero.mp4": {
+  "bytes": 2677203,
+  "sha256": "9c7084ab1b8cd774f34b7943d4cbb4b2fb63e2646592594bd14c38b1a4d2937c"
+ },
+ "assets/hero.webp": {
+  "bytes": 25874,
+  "sha256": "c1a7fbf0d8b29ac4d800e3d47146d001e450c1edf5516f7efea86bd389ffb710"
+ },
+ "assets/how.mp4": {
+  "bytes": 568738,
+  "sha256": "ded301c5c344daeefd3ac54d765b7653fdf3899d4172d0f78b453cf3a02e30ba"
+ },
+ "assets/how.webp": {
+  "bytes": 42358,
+  "sha256": "5f32ed189132a816482b478641a50d5791c513f2c7be092c0f750d326300f47f"
+ },
+ "assets/og.jpg": {
+  "bytes": 111224,
+  "sha256": "e49ae14621a662ecb8dc0c249c46a6c503cf87528779904020864fb63c6c532b"
+ },
+ "assets/pc-de.mp4": {
+  "bytes": 3206189,
+  "sha256": "53c98fcd1e38c8324881df6609f3c9563010037ce43337d1490459601824f790"
+ },
+ "assets/pc-de.webp": {
+  "bytes": 145358,
+  "sha256": "49f63f52f0e039b55efad0e78a85a1a61110ed46b5a205bd1e14240b68aaa44c"
+ },
+ "assets/pc-en.mp4": {
+  "bytes": 3214523,
+  "sha256": "f863954c5f65b62e6b46a824c2a70f8b4be88391d894ed26d273491c417a9bdd"
+ },
+ "assets/pc-en.webp": {
+  "bytes": 145110,
+  "sha256": "78e58e7cd0521306b83b89dd1f3a4972fe3da7e67fb62eb52a1aafbdd0b284bc"
+ },
+ "assets/pc-ja.mp4": {
+  "bytes": 3150069,
+  "sha256": "6c9c3245aaef88ff704f9f9210037dddfa03f73dc0edd2dfdc8553cf2fa3f90a"
+ },
+ "assets/pc-ja.webp": {
+  "bytes": 145980,
+  "sha256": "c8553f22b5cd5e0665a6d07f44155af147e718043d97b32f8b99f8fab81cda06"
+ },
+ "assets/pc-ko.mp4": {
+  "bytes": 3157021,
+  "sha256": "e6618abd6c5b93a5b62285fba16236d2ceefe61cb14dc6598c6e60e52a1e5059"
+ },
+ "assets/pc-ko.webp": {
+  "bytes": 144610,
+  "sha256": "f0b8a60bbae163ff5cd13a48fa9dab60af037f0af43b0d399487b31109600063"
+ },
+ "assets/pc-zh.mp4": {
+  "bytes": 3237096,
+  "sha256": "fc3bc5a9a78d01093def7e14786ea1bdd267fbec0d6edeb3213fcc993c743a89"
+ },
+ "assets/pc-zh.webp": {
+  "bytes": 144978,
+  "sha256": "344abd5af8d9d3218fa4833733dffefb7d70c32872e2ec17171ca41534f46271"
+ }
+}

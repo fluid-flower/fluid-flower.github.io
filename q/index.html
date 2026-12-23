@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Opening Swipe the Flow</title>
+  <script>
+    var appStore = "https://apps.apple.com/app/apple-store/id6766940354?pt=128865715&ct=website-qr&mt=8";
+    var googlePlay = "https://play.google.com/store/apps/details?id=io.github.fluidflower.swipetheflow&referrer=utm_source%3Dwebsite%26utm_medium%3Dqr";
+    var ua = navigator.userAgent;
+    var onAndroid = /android/i.test(ua);
+    // 아이패드는 맥 이름으로 자기를 알리므로 손가락 입력 수로 가린다.
+    var onApplePhone = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    window.location.replace(onAndroid ? googlePlay : onApplePhone ? appStore : "/");
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/apple-store/id6766940354?pt=128865715&amp;ct=website-qr&amp;mt=8">
+  </noscript>
+</head>
+<body>
+  <p><a href="https://apps.apple.com/app/apple-store/id6766940354?pt=128865715&amp;ct=website-qr&amp;mt=8">Open Swipe the Flow on the App Store</a></p>
+  <p><a href="https://play.google.com/store/apps/details?id=io.github.fluidflower.swipetheflow&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dqr">Get Swipe the Flow on Google Play</a></p>
+</body>
+</html>
