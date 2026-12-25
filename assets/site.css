@@ -410,10 +410,24 @@ html:lang(de) .hero h1 {
   cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='14' cy='14' r='11.5' fill='none' stroke='%23000' stroke-opacity='.5' stroke-width='3'/%3E%3Ccircle cx='14' cy='14' r='11.5' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") 14 14, crosshair;
 }
 .flow .hero-film,
-.flow .finale video,
-.flow .hero::after,
-.flow .finale::before {
+.flow .finale video {
   display: none;
+}
+.flow .hero::after,
+.flow .finale::after,
+.flow .finale::before {
+  content: "";
+  display: block;
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 0;
+  height: clamp(96px, 16vh, 180px);
+  background: linear-gradient(transparent, #000);
+  pointer-events: none;
+}
+.flow .finale::before {
+  inset: 0 0 auto;
+  background: linear-gradient(#000, transparent);
 }
 .flow .ink {
   display: block;
@@ -1137,17 +1151,6 @@ details > p {
     position: relative;
     inset: auto;
     grid-area: 1/1;
-  }
-  .flow .hero::after,
-  .flow .finale::after {
-    content: "";
-    display: block;
-    position: absolute;
-    z-index: -1;
-    inset: auto 0 0;
-    height: 96px;
-    background: linear-gradient(transparent, #000);
-    pointer-events: none;
   }
   .flow .hint {
     justify-self: start;
